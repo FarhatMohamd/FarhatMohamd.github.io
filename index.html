@@ -91,6 +91,7 @@ h3 { font-family: var(--sans); font-weight: 600; font-size: 1.0625rem; line-heig
 .state.sent::before { background: var(--accent); border-color: var(--accent); }
 .works p, .entry p, .entry li { color: var(--fg); }
 .en { font-style: italic; }
+.works .code { font-size: .9rem; color: var(--muted); }
 
 figure { margin: 30px 0 0; padding: 18px 18px 14px; background: var(--wash); border-radius: 3px; }
 figure svg { display: block; width: 100%; max-width: 440px; height: auto; margin-inline: auto; }
@@ -187,14 +188,22 @@ footer { margin-top: 64px; padding-top: 14px; border-top: 1px solid var(--rule);
             <div class="head"><h3>Réglage automatique du schéma numérique et initialisation apprise</h3><span class="state sent">soumis</span></div>
             <p>Le schéma temporel repose sur des paramètres de relaxation et de régularisation que l’on règle d’habitude à la main. Je propose de les régler par optimisation bayésienne, et d’utiliser un modèle appris pour fournir un bon point de départ au solveur de Krylov à chaque pas de temps.</p>
             <p class="en">Automatic Tuning of the Relaxation–Regularisation Scheme and Learned Krylov Initial Guesses for Integro-Differential AC-Loss Modelling of HTS Tapes</p>
+            <p class="code">Code&nbsp;: <a href="https://github.com/FarhatMohamd/hts-ac-loss-tapes">github.com/FarhatMohamd/hts-ac-loss-tapes</a></p>
           </li>
           <li>
             <div class="head"><h3>Modèle de substitution et optimisation de conception</h3><span class="state sent">soumis</span></div>
             <p>Construction d’un modèle de substitution des pertes AC, assez rapide pour être placé dans une boucle d’optimisation de conception d’un ruban.</p>
           </li>
           <li>
-            <div class="head"><h3>Identification de J<sub>c</sub>(B) à partir de mesures AC</h3><span class="state">en cours</span></div>
+            <div class="head"><h3>Lois d’échelle et apprentissage des pertes AC d’un ruban mince</h3><span class="state sent">soumis</span></div>
+            <p>Un ruban mince soumis à la fois à un courant et à un champ alternatifs&nbsp;: je réduis le problème par des lois d’échelle, puis j’apprends l’opérateur qui donne les pertes à partir de simulations.</p>
+            <p class="en">Scaling-law reduction for learning AC losses of a thin HTS strip under combined current and field</p>
+            <p class="code">Code et données&nbsp;: <a href="https://doi.org/10.5281/zenodo.23338561">doi:10.5281/zenodo.23338561</a></p>
+          </li>
+          <li>
+            <div class="head"><h3>Identification de J<sub>c</sub>(B) à partir de mesures AC</h3><span class="state sent">en révision</span></div>
             <p>Que peut-on réellement identifier sur la loi J<sub>c</sub>(B) à partir de mesures en régime alternatif&nbsp;? Étude méthodologique, sur données synthétiques, avec un réseau de neurones informé par la physique (PINN) utilisé en problème inverse, sans supposer à l’avance la forme de la loi.</p>
+            <p class="code">Code et données&nbsp;: <a href="https://doi.org/10.5281/zenodo.22957379">doi:10.5281/zenodo.22957379</a></p>
           </li>
           <li>
             <div class="head"><h3>Schémas de linéarisation pour le problème p-curl</h3><span class="state">en cours</span></div>
@@ -258,7 +267,9 @@ footer { margin-top: 64px; padding-top: 14px; border-top: 1px solid var(--rule);
       <div class="sub">
       <h3>Communications en conférence</h3>
       <ul class="pubs">
+        <li>A. Beaudoin, <strong>M. Farhat</strong>. Impact of fracture contact area on macro-dispersion in single rough fractures. <cite>25<sup>e</sup> Congrès Français de Mécanique</cite>, Nantes, août 2022. <a href="https://hal.science/hal-04316704">hal-04316704</a></li>
         <li>H. Menana, <strong>M. Farhat</strong>, M. Hinaje. Integrodifferential modelling of the electromagnetic field in HTS bulks. <cite>23rd Conference on the Computation of Electromagnetic Fields (COMPUMAG 2021)</cite>, Cancún, Mexique, janvier 2022. <a href="https://hal.science/hal-03537562">hal-03537562</a></li>
+        <li>H. Menana, <strong>M. Farhat</strong>, M. Hinaje, B. Douine. An integro-differential time domain scheme for electromagnetic field modeling in HTS materials. <cite>COMPUMAG 2019</cite>, Paris, juillet 2019. <a href="https://hal.science/hal-03212769">hal-03212769</a></li>
         <li><strong>M. Farhat</strong>, H. Menana, M. Hinaje, B. Douine. Modélisation du champ électromagnétique dans les rubans supraconducteurs HTC dans le domaine fréquentiel. <cite>12<sup>es</sup> Journées de Cryogénie et de Supraconductivité</cite>, Aussois, France, juin 2018. <a href="https://hal.science/hal-03213996">hal-03213996</a></li>
       </ul>
       </div>
