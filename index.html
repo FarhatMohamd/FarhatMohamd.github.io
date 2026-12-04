@@ -178,40 +178,45 @@ footer { margin-top: 64px; padding-top: 14px; border-top: 1px solid var(--rule);
       <h2>Recherche</h2>
       <div class="prose">
         <p>Je travaille sur la modélisation numérique pour le calcul des courants induits et des pertes AC dans les rubans supraconducteurs. Je mène ces travaux dans deux directions&nbsp;: rendre les modèles plus rapides et plus simples à régler grâce à l’optimisation et à l’apprentissage automatique, et mieux comprendre mathématiquement les modèles et les schémas numériques utilisés.</p>
-        <p>Le machine learning fait maintenant pleinement partie de ces travaux&nbsp;: modèles de substitution, initialisation apprise des solveurs itératifs, réseaux de neurones informés par la physique pour les problèmes inverses.</p>
+        <p>Le machine learning fait maintenant pleinement partie de ces travaux&nbsp;: modèles de substitution, initialisation apprise des solveurs itératifs, réseaux de neurones informés par la physique pour les problèmes inverses, opérateurs neuronaux.</p>
+      </div>
+
+      <div class="sub">
+        <h3>Articles soumis</h3>
+        <ul class="works">
+          <li>
+            <div class="head"><h3>Modèle de substitution et optimisation de conception</h3><span class="state sent">soumis</span></div>
+            <p>Construction d’un modèle de substitution des pertes de couplage par processus gaussien, assez rapide pour être placé dans une boucle d’optimisation bayésienne de la conception d’un ruban composite multifilamentaire.</p>
+            <p class="en">Gaussian-Process Surrogate Modeling and Bayesian Optimization for Coupling-Loss-Minimizing Design of Multifilamentary HTS Composite Tapes</p>
+          </li>
+          <li>
+            <div class="head"><h3>Identification de J<sub>c</sub>(B) à partir de mesures AC</h3><span class="state sent">en révision</span></div>
+            <p>Que peut-on réellement identifier sur la loi J<sub>c</sub>(B) à partir de mesures en régime alternatif&nbsp;? Étude méthodologique, sur données synthétiques, avec un réseau de neurones informé par la physique (PINN) utilisé en problème inverse, sans supposer à l’avance la forme de la loi.</p>
+            <p class="en">Identifiability of the field dependence of the critical current density from AC losses and Hall-probe profiles of a thin strip in a perpendicular AC field: a synthetic-data methodological study</p>
+            <p class="code">Code et données&nbsp;: <a href="https://doi.org/10.5281/zenodo.22957379">doi:10.5281/zenodo.22957379</a></p>
+          </li>
+          <li>
+            <div class="head"><h3>Le p-laplacien périodique aux grands exposants</h3><span class="state sent">soumis</span></div>
+            <p>Un solveur convexe pour le p-laplacien périodique quand l’exposant devient grand, et l’étude du passage vers l’état critique de Bean, qui correspond à la limite n&nbsp;→&nbsp;∞ de la loi en puissance (voir la figure ci-dessous).</p>
+            <p class="en">The periodic p-Laplacian at large exponents: a convex solver and the approach to Bean’s critical state</p>
+            <p class="code">Preprint&nbsp;: <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7657239">SSRN 7657239</a></p>
+          </li>
+        </ul>
       </div>
 
       <div class="sub">
         <h3>Travaux en cours</h3>
         <ul class="works">
           <li>
-            <div class="head"><h3>Réglage automatique du schéma numérique et initialisation apprise</h3><span class="state sent">soumis</span></div>
-            <p>Le schéma temporel repose sur des paramètres de relaxation et de régularisation que l’on règle d’habitude à la main. Je propose de les régler par optimisation bayésienne, et d’utiliser un modèle appris pour fournir un bon point de départ au solveur de Krylov à chaque pas de temps.</p>
+            <div class="head"><h3>Opérateurs neuronaux à divergence nulle pour les massifs supraconducteurs</h3><span class="state">en cours</span></div>
+            <p>Des opérateurs neuronaux construits pour respecter exactement la condition de divergence nulle, appliqués à l’aimantation tridimensionnelle en champ alternatif de massifs supraconducteurs dont la densité de courant critique n’est pas homogène.</p>
+            <p class="en">Divergence-free neural operators for the three-dimensional alternating-field magnetisation of superconducting bulks with heterogeneous critical current density</p>
+          </li>
+          <li>
+            <div class="head"><h3>Réglage automatique du schéma numérique et initialisation apprise</h3><span class="state">en cours</span></div>
+            <p>Le schéma temporel repose sur des paramètres de relaxation et de régularisation que l’on règle d’habitude à la main. Je propose de les régler automatiquement, et d’utiliser un modèle appris pour fournir un bon point de départ au solveur de Krylov à chaque pas de temps.</p>
             <p class="en">Automatic Tuning of the Relaxation–Regularisation Scheme and Learned Krylov Initial Guesses for Integro-Differential AC-Loss Modelling of HTS Tapes</p>
             <p class="code">Code&nbsp;: <a href="https://github.com/FarhatMohamd/hts-ac-loss-tapes">github.com/FarhatMohamd/hts-ac-loss-tapes</a></p>
-          </li>
-          <li>
-            <div class="head"><h3>Modèle de substitution et optimisation de conception</h3><span class="state sent">soumis</span></div>
-            <p>Construction d’un modèle de substitution des pertes AC, assez rapide pour être placé dans une boucle d’optimisation de conception d’un ruban.</p>
-          </li>
-          <li>
-            <div class="head"><h3>Lois d’échelle et apprentissage des pertes AC d’un ruban mince</h3><span class="state sent">soumis</span></div>
-            <p>Un ruban mince soumis à la fois à un courant et à un champ alternatifs&nbsp;: je réduis le problème par des lois d’échelle, puis j’apprends l’opérateur qui donne les pertes à partir de simulations.</p>
-            <p class="en">Scaling-law reduction for learning AC losses of a thin HTS strip under combined current and field</p>
-            <p class="code">Code et données&nbsp;: <a href="https://doi.org/10.5281/zenodo.23338561">doi:10.5281/zenodo.23338561</a></p>
-          </li>
-          <li>
-            <div class="head"><h3>Identification de J<sub>c</sub>(B) à partir de mesures AC</h3><span class="state sent">en révision</span></div>
-            <p>Que peut-on réellement identifier sur la loi J<sub>c</sub>(B) à partir de mesures en régime alternatif&nbsp;? Étude méthodologique, sur données synthétiques, avec un réseau de neurones informé par la physique (PINN) utilisé en problème inverse, sans supposer à l’avance la forme de la loi.</p>
-            <p class="code">Code et données&nbsp;: <a href="https://doi.org/10.5281/zenodo.22957379">doi:10.5281/zenodo.22957379</a></p>
-          </li>
-          <li>
-            <div class="head"><h3>Schémas de linéarisation pour le problème p-curl</h3><span class="state">en cours</span></div>
-            <p>Étude de schémas de type L-scheme et M-scheme pour le problème p-curl, écrit en champ électrique E.</p>
-          </li>
-          <li>
-            <div class="head"><h3>Pertes de couplage dans les rubans multifilamentaires</h3><span class="state">en cours</span></div>
-            <p>Une règle de somme, issue de la passivité, que doivent vérifier les spectres de pertes de couplage, et son utilisation pour vérifier les modèles. En parallèle, comparaison du recyclage de sous-espaces de Krylov avec l’initialisation apprise.</p>
           </li>
         </ul>
 
