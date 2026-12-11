@@ -89,6 +89,8 @@ h3 { font-family: var(--sans); font-weight: 600; font-size: 1.0625rem; line-heig
 .state { font-size: .8rem; color: var(--muted); white-space: nowrap; }
 .state::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; border: 1px solid var(--muted); }
 .state.sent::before { background: var(--accent); border-color: var(--accent); }
+.state.acc { color: var(--fg); font-weight: 600; }
+.state.acc::before { background: #2e7d32; border-color: #2e7d32; }
 .works p, .entry p, .entry li { color: var(--fg); }
 .en { font-style: italic; }
 .works .code { font-size: .9rem; color: var(--muted); }
@@ -182,18 +184,25 @@ footer { margin-top: 64px; padding-top: 14px; border-top: 1px solid var(--rule);
       </div>
 
       <div class="sub">
+        <h3>Article accepté</h3>
+        <ul class="works">
+          <li>
+            <div class="head"><h3>Identification de J<sub>c</sub>(B) à partir de mesures AC</h3><span class="state acc">accepté</span></div>
+            <p>Que peut-on réellement identifier sur la loi J<sub>c</sub>(B) à partir de mesures en régime alternatif&nbsp;? Étude méthodologique, sur données synthétiques, avec un réseau de neurones informé par la physique (PINN) utilisé en problème inverse, sans supposer à l’avance la forme de la loi.</p>
+            <p class="en">Identifiability of the field dependence of the critical current density from AC losses and Hall-probe profiles of a thin strip in a perpendicular AC field: a synthetic-data methodological study</p>
+            <p class="code">Article accepté pour publication dans <em>Physica Scripta</em> (IOP Publishing), décembre 2026.</p>
+            <p class="code">Code et données&nbsp;: <a href="https://doi.org/10.5281/zenodo.22957379">doi:10.5281/zenodo.22957379</a></p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="sub">
         <h3>Articles soumis</h3>
         <ul class="works">
           <li>
             <div class="head"><h3>Modèle de substitution et optimisation de conception</h3><span class="state sent">soumis</span></div>
             <p>Construction d’un modèle de substitution des pertes de couplage par processus gaussien, assez rapide pour être placé dans une boucle d’optimisation bayésienne de la conception d’un ruban composite multifilamentaire.</p>
             <p class="en">Gaussian-Process Surrogate Modeling and Bayesian Optimization for Coupling-Loss-Minimizing Design of Multifilamentary HTS Composite Tapes</p>
-          </li>
-          <li>
-            <div class="head"><h3>Identification de J<sub>c</sub>(B) à partir de mesures AC</h3><span class="state sent">en révision</span></div>
-            <p>Que peut-on réellement identifier sur la loi J<sub>c</sub>(B) à partir de mesures en régime alternatif&nbsp;? Étude méthodologique, sur données synthétiques, avec un réseau de neurones informé par la physique (PINN) utilisé en problème inverse, sans supposer à l’avance la forme de la loi.</p>
-            <p class="en">Identifiability of the field dependence of the critical current density from AC losses and Hall-probe profiles of a thin strip in a perpendicular AC field: a synthetic-data methodological study</p>
-            <p class="code">Code et données&nbsp;: <a href="https://doi.org/10.5281/zenodo.22957379">doi:10.5281/zenodo.22957379</a></p>
           </li>
           <li>
             <div class="head"><h3>Le p-laplacien périodique aux grands exposants</h3><span class="state sent">soumis</span></div>
